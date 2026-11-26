@@ -1,0 +1,62 @@
+name: Bug report
+description: Something in Claudictive does not work as expected.
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. This issue is public.
+        Please do not paste API keys, tokens, logs, file paths or private code here.
+        To send a log, use Help > Report Bug in the Claudictive hub and mention this issue.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Start a game
+        2. Ask Claude Code to ...
+        3. Press Ctrl+Alt+A
+  - type: input
+    id: game
+    attributes:
+      label: Game and display mode
+      placeholder: e.g. League of Legends, fullscreen
+  - type: input
+    id: app-version
+    attributes:
+      label: Claudictive version
+      placeholder: e.g. 0.9.1
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where you run Claude Code
+      options:
+        - CLI
+        - VS Code extension
+        - JetBrains plugin
+        - Desktop app
+        - Other or not sure
+  - type: input
+    id: cc-version
+    attributes:
+      label: Claude Code version
+      description: Run `claude --version` if you use the CLI.
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: e.g. Windows 11 24H2
+  - type: dropdown
+    id: screens
+    attributes:
+      label: Screens
+      options:
+        - One screen
+        - Two or more screens

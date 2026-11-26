@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security problem
+    url: https://claudictive.com/contact
+    about: Please report security problems privately, not as a public issue.
+  - name: Questions and setup help
+    url: https://discord.gg/tyVKNkHS75
+    about: Ask on the Claudictive Discord.
+  - name: Get Claudictive
+    url: https://www.overwolf.com/app/claudictive-claudictive
+    about: Claudictive is installed from the Overwolf store.

@@ -1,0 +1,35 @@
+name: Feature request
+description: Something you would like Claudictive to do.
+labels: ["idea", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea. Please check open issues first, and add a thumbs up to an existing one if it matches.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The moment in a game or a Claude Code session where this would help.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help
+      description: How you picture it working. Rough is fine.
+  - type: input
+    id: games
+    attributes:
+      label: Games you play
+      placeholder: e.g. Valorant, Dota 2
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where you run Claude Code
+      options:
+        - CLI
+        - VS Code extension
+        - JetBrains plugin
+        - Desktop app
+        - Other or not sure
