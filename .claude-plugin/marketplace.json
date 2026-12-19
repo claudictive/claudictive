@@ -1,0 +1,16 @@
+{
+  "name": "claudictive",
+  "description": "The official Claudictive marketplace for Claude Code. Adds a setup check for the Claudictive in-game overlay on Windows.",
+  "owner": {
+    "name": "Claudictive",
+    "url": "https://claudictive.com"
+  },
+  "plugins": [
+    {
+      "name": "claudictive",
+      "source": "./plugins/claudictive",
+      "description": "Setup and connection check for the Claudictive in-game overlay for Claude Code on Windows.",
+      "homepage": "https://claudictive.com"
+    }
+  ]
+}
