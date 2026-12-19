@@ -2,9 +2,19 @@
 
 **Your Claude Code session, inside your game.**
 
-Claudictive is a free in-game overlay for Claude Code on Windows. It shows the Claude Code session you already have open on top of your game. When Claude wants to run a command, you allow it with <kbd>Ctrl+Alt+A</kbd> or deny it with <kbd>Ctrl+Alt+X</kbd>. When Claude asks a question, you pick the answer in the overlay.
+[![Overwolf v0.9.2](https://img.shields.io/badge/Overwolf-v0.9.2-D34037)](https://www.overwolf.com/app/claudictive-claudictive)
+![Windows 10+](https://img.shields.io/badge/Windows-10%2B-0078D4)
+![Free](https://img.shields.io/badge/Free-2EA44F)
+![Claude Code companion](https://img.shields.io/badge/Claude_Code-companion-D97757)
+[![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/tyVKNkHS75)
 
-It runs on Overwolf and works in the games Overwolf supports.
+Claudictive is a free in-game Overwolf overlay that shows your existing Claude Code session over your game. Approve requests, answer Claude's questions and chat with Claude without alt-tabbing out of the match.
+
+- When Claude wants to run a command, allow it with <kbd>Ctrl+Alt+A</kbd> or deny it with <kbd>Ctrl+Alt+X</kbd>.
+- When Claude asks a question, pick the answer in the overlay.
+- When you want to say something, open the chat with <kbd>Ctrl+Alt+V</kbd>. Your message runs in the same session, and your terminal shows it live.
+
+It is not a separate AI and has no account of its own. It runs on Windows through Overwolf and works in the games Overwolf supports.
 
 **Get it:** [Overwolf store](https://www.overwolf.com/app/claudictive-claudictive) · [claudictive.com](https://claudictive.com)
 
@@ -14,6 +24,7 @@ It runs on Overwolf and works in the games Overwolf supports.
 
 ## Contents
 
+- [What's new in v0.9.2](#whats-new-in-v092)
 - [What it does](#what-it-does)
 - [How it works](#how-it-works)
 - [Install](#install)
@@ -26,12 +37,22 @@ It runs on Overwolf and works in the games Overwolf supports.
 - [Help, bugs and ideas](#help-bugs-and-ideas)
 - [License](#license)
 
+## What's new in v0.9.2
+
+- **Send now.** A message waiting in the "Queued" bar can go out right away. Press **Send now** on the bar, or <kbd>Ctrl+Enter</kbd> in the chat box. Claude reads it after its current step, or stops to read it. The button only shows when your session can take it.
+- **Overlay skins.** Pick a look for the in-game overlay in all games, or give one game its own, in the in-game Settings or the hub's Settings. The first new skin is Control Room. When a game has a skin made for it, the overlay offers it once: Try it, then Keep or Undo, or No thanks. Factorio is the first game with its own skin.
+- **Quick chat.** The Scratch tab is now Quick chat: a "+" tab at the end of your tabs. Ask Claude anything there, no project needed. `/new` still starts a fresh chat.
+- **Live board.** The hub's Live board now shows a "Get ready to play" panel when a terminal needs an update or a restart before you play.
+- **Match summaries.** After each game, the hub still shows what Claude finished while you played. New in v0.9.2: Claudictive also checks whether the game closed normally, and if it did not, offers to send a report. You choose what goes in it, and Preview shows what will be sent.
+
+Also new: calmer game starts, with the in-game window waiting 15 seconds while the game loads (questions and approvals still show at once), and Discord links in the hub. The full list is in the [changelog](CHANGELOG.md#v092-2026-11-27).
+
 ## What it does
 
 - **Same session, not a copy.** Claudictive attaches to the Claude Code session you already run. Same conversation, same sign-in, same context. What you send from the game runs in that open session, and your terminal shows it live.
 - **Approvals in the game.** When Claude wants to run a command or edit a file, the request shows up over the game. Allow or deny it with a hotkey, without opening the chat.
 - **Questions in the game.** When Claude asks you to pick an option, you pick it from the overlay. Back at your desk, you can answer in the terminal instead. Whichever you answer first wins.
-- **Chat without alt-tab.** Open the chat with <kbd>Ctrl+Alt+V</kbd>, type to Claude and close it again. Messages that start with `/` run as Claude Code slash commands.
+- **Chat without alt-tab.** Open the chat with <kbd>Ctrl+Alt+V</kbd>, type to Claude and close it again. Messages that start with `/` run as Claude Code slash commands. For a question that needs no project, use the Quick chat tab.
 - **One tab per terminal.** Each running Claude Code session gets its own tab. A tab that needs you turns amber and chimes, even while you look at another one.
 - **A live board for a second screen.** The desktop hub shows one card per terminal: has a question, needs you, working or done. With a current Claude Code it also shows how full each context window is and how much of your plan you have used.
 - **A summary after every game.** When the game ends, the hub lists what Claude finished while you played: tasks, files changed and commits.
@@ -57,7 +78,7 @@ You can undo the connection any time. See [Uninstall cleanly](docs/user-guide.md
 **You need:**
 
 - Windows 10 or later
-- Claude Code installed and signed in, on the same PC
+- Claude Code installed and signed in, on the same PC. A session needs Claude Code 2.1.311 or newer to take messages from the game. If yours is older, the overlay says so and offers **Update for me**, which runs only once you allow it.
 - A Claude plan that includes Claude Code, or an Anthropic API key
 
 Claudictive is free and shows ads, served by Overwolf. Your Claude usage stays on your own plan or API key.
