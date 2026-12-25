@@ -22,30 +22,27 @@ It is not a separate AI and has no account of its own. It runs on Windows throug
 
 > This repo is Claudictive's public home: docs, changelog and the issue tracker. It does not contain the app or its source code. The app is only distributed through Overwolf.
 
+## Video
+
+[![How to use Claude Code while gaming (without alt-tabbing)](https://i.ytimg.com/vi/PxR2sjbnLRU/hqdefault.jpg)](https://youtu.be/PxR2sjbnLRU)
+
+[How to use Claude Code while gaming (without alt-tabbing)](https://youtu.be/PxR2sjbnLRU) on YouTube.
+
 ## Contents
 
-- [What's new in v0.9.2](#whats-new-in-v092)
+- [Video](#video)
 - [What it does](#what-it-does)
+- [What's new in v0.9.2](#whats-new-in-v092)
 - [How it works](#how-it-works)
 - [Install](#install)
+- [Claude Code companion plugin](#claude-code-companion-plugin)
 - [Hotkeys](#hotkeys)
 - [Works with](#works-with)
-- [Video](#video)
 - [Screenshots](#screenshots)
 - [FAQ](#faq)
 - [Privacy](#privacy)
 - [Help, bugs and ideas](#help-bugs-and-ideas)
 - [License](#license)
-
-## What's new in v0.9.2
-
-- **Send now.** A message waiting in the "Queued" bar can go out right away. Press **Send now** on the bar, or <kbd>Ctrl+Enter</kbd> in the chat box. Claude reads it after its current step, or stops to read it. The button only shows when your session can take it.
-- **Overlay skins.** Pick a look for the in-game overlay in all games, or give one game its own, in the in-game Settings or the hub's Settings. The first new skin is Control Room. When a game has a skin made for it, the overlay offers it once: Try it, then Keep or Undo, or No thanks. Factorio is the first game with its own skin.
-- **Quick chat.** The Scratch tab is now Quick chat: a "+" tab at the end of your tabs. Ask Claude anything there, no project needed. `/new` still starts a fresh chat.
-- **Live board.** The hub's Live board now shows a "Get ready to play" panel when a terminal needs an update or a restart before you play.
-- **Match summaries.** After each game, the hub still shows what Claude finished while you played. New in v0.9.2: Claudictive also checks whether the game closed normally, and if it did not, offers to send a report. You choose what goes in it, and Preview shows what will be sent.
-
-Also new: calmer game starts, with the in-game window waiting 15 seconds while the game loads (questions and approvals still show at once), and Discord links in the hub. The full list is in the [changelog](CHANGELOG.md#v092-2026-11-27).
 
 ## What it does
 
@@ -57,10 +54,20 @@ Also new: calmer game starts, with the in-game window waiting 15 seconds while t
 - **A live board for a second screen.** The desktop hub shows one card per terminal: has a question, needs you, working or done. With a current Claude Code it also shows how full each context window is and how much of your plan you have used.
 - **A summary after every game.** When the game ends, the hub lists what Claude finished while you played: tasks, files changed and commits.
 
+## What's new in v0.9.2
+
+- **Send now.** A message waiting in the "Queued" bar can go out right away. Press **Send now** on the bar, or <kbd>Ctrl+Enter</kbd> in the chat box. Claude reads it after its current step, or stops to read it. The button only shows when your session can take it.
+- **Overlay skins.** Pick a look for the in-game overlay in all games, or give one game its own, in the in-game Settings or the hub's Settings. The first new skin is Control Room. When a game has a skin made for it, the overlay offers it once: Try it, then Keep or Undo, or No thanks. Factorio is the first game with its own skin.
+- **Quick chat.** The Scratch tab is now Quick chat: a "+" tab at the end of your tabs. Ask Claude anything there, no project needed. `/new` still starts a fresh chat.
+- **Live board.** The hub's Live board now shows a "Get ready to play" panel when a terminal needs an update or a restart before you play.
+- **Match summaries.** After each game, the hub still shows what Claude finished while you played. New in v0.9.2: Claudictive also checks whether the game closed normally, and if it did not, offers to send a report. You choose what goes in it, and Preview shows what will be sent.
+
+Also new: calmer game starts, with the in-game window waiting 15 seconds while the game loads (questions and approvals still show at once), and Discord links in the hub. The full list is in the [changelog](CHANGELOG.md#v092-2026-11-27).
+
 ## How it works
 
 1. You keep using Claude Code as usual, in the terminal, an IDE or the desktop app.
-2. The first time you open the Claudictive hub, it asks to connect to Claude Code. The Connect screen lists everything it will add to your Claude Code setup before it writes anything. This uses Claude Code's own hooks and a small Claude Code mod. Nothing is written until you click **Allow**.
+2. The first time you open the Claudictive hub, it asks to connect to Claude Code. The Connect screen lists everything it will add to your Claude Code setup before it writes anything. This uses Claude Code's own hooks (`PreToolUse`, `Notification` and `UserPromptSubmit`) and a small Claude Code mod. Nothing is written until you click **Allow**.
 3. When Claude needs you, the request reaches the overlay through those hooks. Your answer goes back into the same session.
 4. When you close the game, the session is handed back to your terminal.
 
@@ -85,6 +92,21 @@ Claudictive is free and shows ads, served by Overwolf. Your Claude usage stays o
 
 The [user guide](docs/user-guide.md) walks through setup and daily use.
 
+## Claude Code companion plugin
+
+This repo is also a small Claude Code plugin marketplace. The marketplace manifest is [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json), and the plugin itself lives in [`plugins/claudictive`](plugins/claudictive).
+
+The plugin adds one command, `/claudictive:check`. It walks you through setup and confirms the overlay is connected to Claude Code. It does not install the overlay, and it does not change your Claude Code settings or hooks. The Claudictive hub still manages its own connection after you click **Connect** and allow the listed changes.
+
+To add it, run these in Claude Code:
+
+```
+/plugin marketplace add claudictive/claudictive
+/plugin install claudictive@claudictive
+```
+
+Then run `/claudictive:check`. You still need the overlay from the [Overwolf store](https://www.overwolf.com/app/claudictive-claudictive).
+
 ## Hotkeys
 
 These are the defaults. Change them in the hub under **Settings > Hotkeys**, or in Overwolf's own settings. Hotkeys work only while a game is running.
@@ -106,12 +128,6 @@ These are the defaults. Change them in the hub under **Settings > Hotkeys**, or 
 **Games:** any game Overwolf supports, including League of Legends, Valorant, Counter-Strike 2, Fortnite, Apex Legends, Dota 2, Minecraft, World of Warcraft, Overwatch 2, Marvel Rivals, Rainbow Six Siege, Rocket League and Total War: Shogun 2. See [Overwolf's supported games](https://www.overwolf.com/supported-games).
 
 **System:** Windows only, because Overwolf is Windows only.
-
-## Video
-
-[![How to use Claude Code while gaming (without alt-tabbing)](https://i.ytimg.com/vi/PxR2sjbnLRU/hqdefault.jpg)](https://youtu.be/PxR2sjbnLRU)
-
-[How to use Claude Code while gaming (without alt-tabbing)](https://youtu.be/PxR2sjbnLRU) on YouTube.
 
 ## Screenshots
 
