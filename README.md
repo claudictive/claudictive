@@ -67,7 +67,7 @@ Also new: calmer game starts, with the in-game window waiting 15 seconds while t
 ## How it works
 
 1. You keep using Claude Code as usual, in the terminal, an IDE or the desktop app.
-2. The first time you open the Claudictive hub, it asks to connect to Claude Code. The Connect screen lists everything it will add to your Claude Code setup before it writes anything. This uses Claude Code's own hooks (`PreToolUse`, `Notification` and `UserPromptSubmit`) and a small Claude Code mod. Nothing is written until you click **Allow**.
+2. The first time you open the Claudictive hub, it asks to connect to Claude Code. The Connect screen lists everything it will add to your Claude Code setup before it writes anything. This uses Claude Code's own hooks (`PreToolUse`, `Notification` and `UserPromptSubmit`) and a small Claude Code mod. Nothing is written until you click **Connect**.
 3. When Claude needs you, the request reaches the overlay through those hooks. Your answer goes back into the same session.
 4. When you close the game, the session is handed back to your terminal.
 
@@ -85,7 +85,7 @@ You can undo the connection any time. See [Uninstall cleanly](docs/user-guide.md
 **You need:**
 
 - Windows 10 or later
-- Claude Code installed and signed in, on the same PC. A session needs Claude Code 2.1.311 or newer to take messages from the game. If yours is older, the overlay says so and offers **Update for me**, which runs only once you allow it.
+- Claude Code installed and signed in, on the same PC. A session needs Claude Code 2.1.311 or newer to take messages from the game. If yours is older, the overlay says so and offers **Update for me**, which runs only once you allow it. The VS Code extension and the desktop app update on their own.
 - A Claude plan that includes Claude Code, or an Anthropic API key
 
 Claudictive is free and shows ads, served by Overwolf. Your Claude usage stays on your own plan or API key.
@@ -96,7 +96,7 @@ The [user guide](docs/user-guide.md) walks through setup and daily use.
 
 This repo is also a small Claude Code plugin marketplace. The marketplace manifest is [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json), and the plugin itself lives in [`plugins/claudictive`](plugins/claudictive).
 
-The plugin adds one command, `/claudictive:check`. It walks you through setup and confirms the overlay is connected to Claude Code. It does not install the overlay, and it does not change your Claude Code settings or hooks. The Claudictive hub still manages its own connection after you click **Connect** and allow the listed changes.
+The plugin adds one command, `/claudictive:check`. It walks you through setup and confirms the overlay is connected to Claude Code. It does not install the overlay, and it does not change your Claude Code settings or hooks. The Claudictive hub still manages its own connection after you read the listed changes and click **Connect**.
 
 To add it, run these in Claude Code:
 
@@ -156,7 +156,7 @@ Yes. Each live session gets its own tab in the overlay and its own card on the h
 If your terminal session runs in auto mode, permission prompts stay with your terminal's auto mode instead of popping up in the game.
 
 **Will I get banned?**
-Claudictive runs on Overwolf, an overlay platform that game publishers allow. It does not modify game files, read game memory or automate input.
+No. Overwolf's own words: ["Overwolf and all official Overwolf apps will NOT get you banned."](https://support.overwolf.com/support/solutions/articles/9000182312-overwolf-won-t-get-you-banned) Claudictive is in the official Overwolf Appstore. It does not modify game files, read game memory or automate input.
 
 **Is it free?**
 Yes. It shows ads, served by Overwolf. Your Claude usage stays on your own plan or API key, and Claudictive never charges you for it.

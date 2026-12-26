@@ -7,7 +7,7 @@ A short guide to setting up Claudictive and using it in a game. For problems, se
 You need:
 
 - Windows 10 or later
-- Claude Code installed and signed in on the same PC: the CLI, the VS Code extension, the JetBrains plugin or the desktop app
+- Claude Code installed and signed in on the same PC (2.1.311 or newer to send messages from the game): the CLI, the VS Code extension, the JetBrains plugin or the desktop app
 - A Claude plan that includes Claude Code, or an Anthropic API key
 
 Claudictive does not have its own account and never asks for your Claude sign-in.
@@ -20,7 +20,7 @@ Get Claudictive from the [Overwolf store](https://www.overwolf.com/app/claudicti
 
 Open the Claudictive hub. The Connect screen lists everything Claudictive will add to your Claude Code setup, before it writes anything. It uses Claude Code's own hooks and a small Claude Code mod.
 
-- Click **Allow** to connect. You can then answer terminal approvals from the game, and your session is handed back to your terminal after a game.
+- Click **Connect**. You can then answer terminal approvals from the game, and your session is handed back to your terminal after a game.
 - Click **Not now** to skip. The overlay chat still works, but terminal approvals stay in your terminal.
 
 You can remove the connection later from the hub's Settings. See [Uninstall cleanly](#uninstall-cleanly).
@@ -87,7 +87,7 @@ If you close the game while Claude is still working, Claudictive stops that turn
 
 Do these in order:
 
-1. Open the hub, go to **Settings > Privacy & Data** and click **Remove Claude Code integration**. This reverses what Claudictive added to your Claude Code setup.
+1. Open the hub, go to **Settings > Privacy & Data** and click **Remove Claude Code integration**. This reverses most of what Claudictive added to your Claude Code setup. The [privacy policy](https://claudictive.com/privacy) lists the few leftovers.
 2. Then uninstall Claudictive from Overwolf.
 
 Uninstalling on its own leaves the Claude Code changes in place. The [privacy policy](https://claudictive.com/privacy) lists each change and anything you may want to delete by hand.

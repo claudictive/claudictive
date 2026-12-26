@@ -6,13 +6,13 @@ If none of this helps, [open an issue](../../../issues/new/choose) or ask on [Di
 
 1. Check that the game is on [Overwolf's supported games list](https://www.overwolf.com/supported-games).
 2. Check that Overwolf's in-game overlay is turned on for that game, in Overwolf's settings.
-3. Press <kbd>Ctrl+Alt+G</kbd>.
+3. If you see no pill at all, press <kbd>Ctrl+Alt+G</kbd> to show the overlay. If you see the small pill, <kbd>Ctrl+Alt+V</kbd> opens the chat.
 
 Still nothing? Send a bug report from the hub with the log attached.
 
 ## The hub does not say Connected
 
-1. Make sure you clicked **Allow** on the Connect screen.
+1. Make sure you clicked **Connect** on the Connect screen.
 2. In any terminal, ask Claude Code to do something that uses a tool, like listing your files.
 3. Check that Claude Code runs on the same PC as Claudictive.
 
